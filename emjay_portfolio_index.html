@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emjay Valencia — Portfolio</title>
+  <meta name="description" content="Senior Project Manager portfolio — PMO builds, infra, and product delivery." />
+  <meta property="og:title" content="Emjay Valencia — Portfolio" />
+  <meta property="og:description" content="Senior Project Manager portfolio — PMO builds, infra, and product delivery." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .chip { @apply inline-flex items-center rounded-full border px-3 py-1 text-sm; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="font-extrabold tracking-tight text-xl">EMJAY <span class="text-indigo-600">VALENCIA</span></a>
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#experience" class="hover:text-indigo-600">Experience</a>
+        <a href="#projects" class="hover:text-indigo-600">Projects</a>
+        <a href="#skills" class="hover:text-indigo-600">Skills</a>
+        <a href="#certs" class="hover:text-indigo-600">Certs</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <a href="#contact" class="md:inline-flex hidden bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl shadow-sm">Hire Me</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Senior Project Manager<br><span class="text-indigo-600">PMO builder • Infra & Product Delivery</span></h1>
+        <p class="mt-4 text-slate-700 text-lg">Results-driven PM with a track record leading remote dev teams, shipping portals & websites, and driving infra readiness at enterprise scale. Clear comms, tight cadence, zero drama delivery.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <span class="chip border-slate-300">Agile / Scrum</span>
+          <span class="chip border-slate-300">Change Management</span>
+          <span class="chip border-slate-300">Risk / RAID</span>
+          <span class="chip border-slate-300">SDLC</span>
+          <span class="chip border-slate-300">Infra Readiness</span>
+        </div>
+        <div class="mt-8 flex gap-3">
+          <a href="#projects" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-3 rounded-xl shadow">See Projects</a>
+          <a href="#contact" class="px-5 py-3 rounded-xl border border-slate-300 hover:border-slate-400">Contact</a>
+          <a href="https://drive.google.com/file/d/15dyuFvRB3vxW9ESHoFvFs8YA7Q3Hle73/view?usp=sharing&utm_source=portfolio&utm_medium=button&utm_campaign=resume_download" target="_blank" class="px-5 py-3 rounded-xl border border-indigo-500 text-indigo-600 hover:bg-indigo-50">Download Résumé</a>
+        </div>
+      </div>
+      <div class="md:justify-self-end">
+        <div class="bg-gradient-to-br from-indigo-600/10 to-fuchsia-500/10 border border-indigo-100 rounded-3xl p-6 shadow-sm">
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3"><span class="font-semibold min-w-24">Location</span><span>Quezon City, Philippines</span></li>
+            <li class="flex items-start gap-3"><span class="font-semibold min-w-24">Email</span><a class="text-indigo-700 underline" href="mailto:mjvalen05@outlook.com">mjvalen05@outlook.com</a></li>
+            <li class="flex items-start gap-3"><span class="font-semibold min-w-24">Phone</span><a class="text-indigo-700" href="tel:+639605665425" onclick="this.textContent='Tap to reveal'; this.removeAttribute('href');">+63 960 566 5425</a></li>
+            <li class="flex items-start gap-3"><span class="font-semibold min-w-24">LinkedIn</span><a class="text-indigo-700 underline" href="https://www.linkedin.com/in/emjay-valencia?utm_source=portfolio&utm_medium=link&utm_campaign=linkedin_profile" target="_blank" rel="noreferrer">linkedin.com/in/emjay-valencia</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <!-- (Experience section unchanged) -->
+
+  <!-- Contact -->
+  <section id="contact" class="bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-14">
+      <h2 class="text-2xl md:text-3xl font-bold">Let’s ship outcomes</h2>
+      <p class="mt-2 text-slate-700">Open to Senior PM / Delivery roles. Remote-first; US/EU/APAC overlap friendly.</p>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <a href="mailto:mjvalen05@outlook.com" class="block p-6 rounded-2xl border border-slate-200 hover:border-indigo-300 bg-slate-50">📧 Email</a>
+        <a href="tel:+639605665425" onclick="this.textContent='Tap to reveal'; this.removeAttribute('href');" class="block p-6 rounded-2xl border border-slate-200 hover:border-indigo-300 bg-slate-50">📞 Call</a>
+        <a href="https://www.linkedin.com/in/emjay-valencia?utm_source=portfolio&utm_medium=button&utm_campaign=linkedin_profile" target="_blank" class="block p-6 rounded-2xl border border-slate-200 hover:border-indigo-300 bg-slate-50">💼 LinkedIn</a>
+        <a href="https://drive.google.com/file/d/15dyuFvRB3vxW9ESHoFvFs8YA7Q3Hle73/view?usp=sharing&utm_source=portfolio&utm_medium=button&utm_campaign=resume_download" target="_blank" class="block p-6 rounded-2xl border border-slate-200 hover:border-indigo-300 bg-slate-50">📄 Download Résumé</a>
+      </div>
+      <p class="mt-6 text-xs text-slate-500">© <span id="yr"></span> Emjay Valencia • Built with Tailwind • Ready for GitHub Pages</p>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
